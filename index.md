@@ -19,7 +19,10 @@ Google's use of this data is described in Google's privacy policy: https://polic
 In the EEA, UK and Switzerland the game asks for consent through Google's consent form before personalized ads are shown. You can reset or limit the advertising ID in your Android settings.
 
 ## In-app purchases
-This test version contains **no real payments**. Shop items are free test items.
+The game offers optional in-app purchases (brain packs, bundles, Season Pass). All payments are processed by **Google Play Billing**; we never see or store your card or payment details. The game keeps only a purchase token on your device so that a purchase is not delivered twice. Google's handling of payment data is described in the Google Payments privacy notice: https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice
+
+## App updates
+The game may ask Google Play whether a newer version is available and offer to update. No personal data is sent by the game for this.
 
 ## Children
 The game is not directed at children under 13 and does not knowingly collect their personal data.
@@ -37,6 +40,6 @@ For questions about this policy, contact the developer through the e-mail addres
 - O'yin jarayoni (daraja, tangalar, restoran) **faqat telefoningizda** saqlanadi, bizga yuborilmaydi.
 - Hisob, chat, ism, e-pochta, kontaktlar, joylashuv, kamera yoki mikrofon so'ralmaydi.
 - O'yinda **ixtiyoriy mukofotli reklama** bor (faqat o'zingiz tugmani bossangiz). Uni Google AdMob ko'rsatadi va u reklama identifikatori, taxminiy joylashuv (IP orqali), qurilma ma'lumotlari va reklama bilan o'zaro ta'sirni to'plashi mumkin. Batafsil: https://policies.google.com/privacy
-- Ushbu test versiyada haqiqiy to'lov yo'q.
+- O'yinda ixtiyoriy ichki xaridlar bor. To'lovni **Google Play** qabul qiladi, karta ma'lumotlaringiz bizga kelmaydi.
 - O'yinni o'chirsangiz, barcha ma'lumotlari ham o'chadi.
 - Savollar uchun: Google Play sahifasidagi dasturchi e-pochtasi.
