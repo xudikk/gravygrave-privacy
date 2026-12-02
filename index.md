@@ -1,0 +1,42 @@
+# Privacy Policy — Gravy Grave
+
+*Last updated: 2 December 2026*
+
+Gravy Grave ("the game"), published by **Xudoyberdi Egamberdiyev**, is a single-player restaurant simulation game for Android.
+
+## What the game itself collects
+- **Game progress** (level, coins, restaurant layout, settings) is stored **only on your device**. It is not sent to us.
+- The game has no accounts, no chat and does not ask for your name, e-mail, contacts, location, camera or microphone.
+- To keep in-game timers fair, the game reads the current time from a Google server (an empty web request). No personal data is sent.
+
+## Advertising (Google AdMob)
+The game shows **optional rewarded video ads** — only when you tap a button to get a bonus. To serve these ads, Google AdMob may collect and process:
+- the device advertising ID,
+- approximate location derived from IP address,
+- device and app information, ad interactions and diagnostics.
+
+Google's use of this data is described in Google's privacy policy: https://policies.google.com/privacy and https://policies.google.com/technologies/ads.
+In the EEA, UK and Switzerland the game asks for consent through Google's consent form before personalized ads are shown. You can reset or limit the advertising ID in your Android settings.
+
+## In-app purchases
+This test version contains **no real payments**. Shop items are free test items.
+
+## Children
+The game is not directed at children under 13 and does not knowingly collect their personal data.
+
+## Deleting data
+Uninstalling the game deletes all game data stored on the device.
+
+## Contact
+For questions about this policy, contact the developer through the e-mail address shown on the game's Google Play page.
+
+---
+
+# Maxfiylik siyosati — Gravy Grave (o'zbekcha qisqacha)
+
+- O'yin jarayoni (daraja, tangalar, restoran) **faqat telefoningizda** saqlanadi, bizga yuborilmaydi.
+- Hisob, chat, ism, e-pochta, kontaktlar, joylashuv, kamera yoki mikrofon so'ralmaydi.
+- O'yinda **ixtiyoriy mukofotli reklama** bor (faqat o'zingiz tugmani bossangiz). Uni Google AdMob ko'rsatadi va u reklama identifikatori, taxminiy joylashuv (IP orqali), qurilma ma'lumotlari va reklama bilan o'zaro ta'sirni to'plashi mumkin. Batafsil: https://policies.google.com/privacy
+- Ushbu test versiyada haqiqiy to'lov yo'q.
+- O'yinni o'chirsangiz, barcha ma'lumotlari ham o'chadi.
+- Savollar uchun: Google Play sahifasidagi dasturchi e-pochtasi.
