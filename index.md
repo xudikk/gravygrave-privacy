@@ -1,11 +1,12 @@
 # Privacy Policy — Gravy Grave
 
-*Last updated: 2 December 2026*
+*Last updated: 16 December 2026*
 
 Gravy Grave ("the game"), published by **Xudoyberdi Egamberdiyev**, is a single-player restaurant simulation game for Android.
 
 ## What the game itself collects
-- **Game progress** (level, coins, restaurant layout, settings) is stored **only on your device**. It is not sent to us.
+- **Game progress** (level, coins, restaurant layout, settings) is stored on your device. It is not sent to us.
+- **Cloud save (optional):** if you are signed in to **Google Play Games**, a copy of your game progress is saved to your Google Play Games account ("Saved Games") so you can restore it on a new phone. This copy is stored by Google under your Google account; we have no access to it. You can delete it in the Google Play Games app or your Google account settings. Google's privacy policy: https://policies.google.com/privacy
 - The game has no accounts, no chat and does not ask for your name, e-mail, contacts, location, camera or microphone.
 - To keep in-game timers fair, the game reads the current time from a Google server (an empty web request). No personal data is sent.
 
@@ -28,7 +29,7 @@ The game may ask Google Play whether a newer version is available and offer to u
 The game is not directed at children under 13 and does not knowingly collect their personal data.
 
 ## Deleting data
-Uninstalling the game deletes all game data stored on the device.
+Uninstalling the game deletes all game data stored on the device. A cloud copy in Google Play Games (if any) stays in your Google account until you delete it there.
 
 ## Contact
 For questions about this policy, contact the developer through the e-mail address shown on the game's Google Play page.
@@ -37,7 +38,8 @@ For questions about this policy, contact the developer through the e-mail addres
 
 # Maxfiylik siyosati — Gravy Grave (o'zbekcha qisqacha)
 
-- O'yin jarayoni (daraja, tangalar, restoran) **faqat telefoningizda** saqlanadi, bizga yuborilmaydi.
+- O'yin jarayoni (daraja, tangalar, restoran) telefoningizda saqlanadi, bizga yuborilmaydi.
+- **Bulutli saqlash (ixtiyoriy):** Google Play Games'ga kirgan bo'lsangiz, progress nusxasi Google hisobingizdagi "Saved Games" ga saqlanadi (yangi telefonda tiklash uchun). Uni Google saqlaydi, bizda unga kirish yo'q.
 - Hisob, chat, ism, e-pochta, kontaktlar, joylashuv, kamera yoki mikrofon so'ralmaydi.
 - O'yinda **ixtiyoriy mukofotli reklama** bor (faqat o'zingiz tugmani bossangiz). Uni Google AdMob ko'rsatadi va u reklama identifikatori, taxminiy joylashuv (IP orqali), qurilma ma'lumotlari va reklama bilan o'zaro ta'sirni to'plashi mumkin. Batafsil: https://policies.google.com/privacy
 - O'yinda ixtiyoriy ichki xaridlar bor. To'lovni **Google Play** qabul qiladi, karta ma'lumotlaringiz bizga kelmaydi.
